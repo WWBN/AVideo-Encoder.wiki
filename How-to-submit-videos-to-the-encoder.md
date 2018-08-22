@@ -1,5 +1,7 @@
 ## The Encoder is the best way to submit videos to your YouPHPTube
 
+Alternative ways you can find here: https://github.com/DanielnetoDotCom/YouPHPTube/wiki/About-Video-Upload
+
 With the encoder you will have different resolutions of the video, the initial image (poster) and animated GIF will be extracted automatically. in addition to the encoder, we will ensure that your MP4 file uses the correct codec.
 
 After login on the encoder, you will see on the right side a panel with the title **"Share Videos"**;
