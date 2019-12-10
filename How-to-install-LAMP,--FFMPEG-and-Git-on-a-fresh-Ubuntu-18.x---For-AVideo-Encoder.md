@@ -17,11 +17,11 @@ To install LAMP, FFMPEG and Git just open a terminal and type the following line
 
 after all installations are complete type this command line:
 
-`cd /var/www/html && sudo git clone https://github.com/DanielnetoDotCom/YouPHPTube-Encoder.git`
+`cd /var/www/html && sudo git clone https://github.com/WWBN/AVideo-Encoder.git`
 
-Here you are ready to install YouPHPTube upload and play videos, but if you want to be able to **download videos from other sites like Youtube, Vimeo, YouPHPTube sites and more, directly to your site**. You will need to install [youtube-dl](https://github.com/rg3/youtube-dl)
+Here you are ready to install AVideo upload and play videos, but if you want to be able to **download videos from other sites like Youtube, Vimeo, AVideo sites and more, directly to your site**. You will need to install [avideo-dl](https://github.com/rg3/avideo-dl)
 
-Youtube-dl depends on Python, so first you will need [Python](https://www.python.org/)
+AVideo-dl depends on Python, so first you will need [Python](https://www.python.org/)
 
 `sudo apt-get install python`
 
