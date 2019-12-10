@@ -1,6 +1,6 @@
 Just copy and paste this:
 
-`sudo apt-get install apache2 php7.1 libapache2-mod-php7.1 php7.1-mysql php7.1-curl php7.1-gd php7.1-intl mysql-server mysql-client ffmpeg git libimage-exiftool-perl php7.1-xml && cd /var/www/html && sudo git clone https://github.com/WWBN/AVideo-Encoder.git && sudo apt-get install python && sudo curl -L https://yt-dl.org/downloads/latest/avideo-dl -o /usr/local/bin/avideo-dl && sudo chmod a+rx /usr/local/bin/avideo-dl`
+`sudo apt-get install apache2 php7.1 libapache2-mod-php7.1 php7.1-mysql php7.1-curl php7.1-gd php7.1-intl mysql-server mysql-client ffmpeg git libimage-exiftool-perl php7.1-xml && cd /var/www/html && sudo git clone https://github.com/WWBN/AVideo-Encoder.git && sudo apt-get install python && sudo curl -L https://yt-dl.org/downloads/latest/youtube-dl -o /usr/local/bin/youtube-dl && sudo chmod a+rx /usr/local/bin/youtube-dl`
 
 or folowing the instructions
 
@@ -27,11 +27,11 @@ AVideo-dl depends on Python, so first you will need [Python](https://www.python.
 
 Now to install avideo-dl right away for all UNIX users (Linux, OS X, etc.), type:
 
-`sudo curl -L https://yt-dl.org/downloads/latest/avideo-dl -o /usr/local/bin/avideo-dl && sudo chmod a+rx /usr/local/bin/avideo-dl`
+`sudo curl -L https://yt-dl.org/downloads/latest/youtube-dl -o /usr/local/bin/youtube-dl && sudo chmod a+rx /usr/local/bin/youtube-dl`
 
 If you do not have curl, you can alternatively use a recent wget:
 
-`sudo wget https://yt-dl.org/downloads/latest/avideo-dl -O /usr/local/bin/avideo-dl && sudo chmod a+rx /usr/local/bin/avideo-dl`
+`sudo wget https://yt-dl.org/downloads/latest/youtube-dl -O /usr/local/bin/youtube-dl && sudo chmod a+rx /usr/local/bin/youtube-dl`
 
 We have a video that can explain more details with this step by step. 
 [Video Tutorial](http://tutorials.avideo.com/video/how-to-install-avideo-in-a-fresh-ubuntu-server)
