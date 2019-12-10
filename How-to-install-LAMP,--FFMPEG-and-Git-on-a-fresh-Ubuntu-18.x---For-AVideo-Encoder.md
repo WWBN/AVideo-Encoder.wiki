@@ -1,11 +1,11 @@
 Just copy and paste this:
 
-`sudo apt-get install apache2 php7.1 libapache2-mod-php7.1 php7.1-mysql php7.1-curl php7.1-gd php7.1-intl mysql-server mysql-client ffmpeg git libimage-exiftool-perl php7.1-xml && cd /var/www/html && sudo git clone https://github.com/DanielnetoDotCom/YouPHPTube-Encoder.git && sudo apt-get install python && sudo curl -L https://yt-dl.org/downloads/latest/youtube-dl -o /usr/local/bin/youtube-dl && sudo chmod a+rx /usr/local/bin/youtube-dl`
+`sudo apt-get install apache2 php7.1 libapache2-mod-php7.1 php7.1-mysql php7.1-curl php7.1-gd php7.1-intl mysql-server mysql-client ffmpeg git libimage-exiftool-perl php7.1-xml && cd /var/www/html && sudo git clone https://github.com/WWBN/AVideo-Encoder.git && sudo apt-get install python && sudo curl -L https://yt-dl.org/downloads/latest/avideo-dl -o /usr/local/bin/avideo-dl && sudo chmod a+rx /usr/local/bin/avideo-dl`
 
 or folowing the instructions
 
 
-**LAMP** is short for **L**inux, **A**pache, **M**ySQL, **P**HP. This tutorial shows how you can install an Apache web server on an Ubuntu 18.x server with PHP 7.1 (mod_php) and MySQL. A LAMP setup is a perfect basis for your YouPHPTube.
+**LAMP** is short for **L**inux, **A**pache, **M**ySQL, **P**HP. This tutorial shows how you can install an Apache web server on an Ubuntu 18.x server with PHP 7.1 (mod_php) and MySQL. A LAMP setup is a perfect basis for your AVideo Platform.
 
 **FFmpeg** is a free software project that produces libraries and programs for handling multimedia data. FFmpeg includes libavcodec, an audio/video codec library used by several other projects, libavformat (Lavf), an audio/video container mux and demux library, and the ffmpeg command line program for transcoding multimedia files.
 
@@ -25,16 +25,16 @@ AVideo-dl depends on Python, so first you will need [Python](https://www.python.
 
 `sudo apt-get install python`
 
-Now to install youtube-dl right away for all UNIX users (Linux, OS X, etc.), type:
+Now to install avideo-dl right away for all UNIX users (Linux, OS X, etc.), type:
 
-`sudo curl -L https://yt-dl.org/downloads/latest/youtube-dl -o /usr/local/bin/youtube-dl && sudo chmod a+rx /usr/local/bin/youtube-dl`
+`sudo curl -L https://yt-dl.org/downloads/latest/avideo-dl -o /usr/local/bin/avideo-dl && sudo chmod a+rx /usr/local/bin/avideo-dl`
 
 If you do not have curl, you can alternatively use a recent wget:
 
-`sudo wget https://yt-dl.org/downloads/latest/youtube-dl -O /usr/local/bin/youtube-dl && sudo chmod a+rx /usr/local/bin/youtube-dl`
+`sudo wget https://yt-dl.org/downloads/latest/avideo-dl -O /usr/local/bin/avideo-dl && sudo chmod a+rx /usr/local/bin/avideo-dl`
 
 We have a video that can explain more details with this step by step. 
-[Video Tutorial](http://tutorials.youphptube.com/video/how-to-install-youphptube-in-a-fresh-ubuntu-server)
+[Video Tutorial](http://tutorials.avideo.com/video/how-to-install-avideo-in-a-fresh-ubuntu-server)
 
 We hope you have fun!
-If you need help, have any question or Issue please open an Issue on [https://github.com/DanielnetoDotCom/YouPHPTube/issues](https://github.com/DanielnetoDotCom/YouPHPTube/issues)
+If you need help, have any question or Issue please open an Issue on [https://github.com/WWBN/AVideo/issues](https://github.com/WWBN/AVideo/issues)
