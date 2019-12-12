@@ -1,1 +1,1 @@
-Welcome to the YouPHPTube-Encoder wiki!
+Welcome to the AVideo-Encoder wiki!
