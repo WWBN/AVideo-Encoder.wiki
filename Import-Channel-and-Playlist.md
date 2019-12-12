@@ -1,4 +1,4 @@
-Since June 28 2018 YouPHPTube support import a full channel
+Since June 28 2018 AVideo Platform supports the import a full channels from popular video sharing sites
 
 The channel will be imported in reverse order, what means from the oldest video to the newest, this way keeping the chronological sequence of your videos.
 
