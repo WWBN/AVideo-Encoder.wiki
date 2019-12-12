@@ -37,4 +37,4 @@ We have a video that can explain more details with this step by step.
 [Video Tutorial](http://tutorials.avideo.com/video/how-to-install-youphptube-in-a-fresh-ubuntu-server)
 
 We hope you have fun!
-If you need help, have any question or Issue please open an Issue on [https://github.com/W/AVideo/issues](https://github.com/WWBN/AVideo/issues)
+If you need help, have any question or Issue please open an Issue on [https://github.com/WWBN/AVideo/issues](https://github.com/WWBN/AVideo/issues)
