@@ -1,6 +1,6 @@
-## The Encoder is the best way to submit videos to your YouPHPTube
+## The AVideo Encoder is the best way to submit videos to your AVideo Platform
 
-Alternative ways you can find here: https://github.com/DanielnetoDotCom/YouPHPTube/wiki/About-Video-Upload
+Alternative ways you can find here: https://github.com/WWBN/AVideo/wiki/About-Video-Upload
 
 With the encoder you will have different resolutions of the video, the initial image (poster) and animated GIF will be extracted automatically. in addition to the encoder, we will ensure that your MP4 file uses the correct codec.
 
@@ -18,4 +18,4 @@ That is my favorite way, with this you can download videos from other sites to y
 
 ### Bulk encoder
 
-This function can be disabled on the configuration.php file, but for its function check here: https://github.com/DanielnetoDotCom/YouPHPTube/wiki/Bulk-Upload-Videos
+This function can be disabled on the configuration.php file, but for its function check here: https://github.com/WWBN/AVideo/wiki/Bulk-Upload-Videos
