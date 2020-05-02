@@ -1,11 +1,11 @@
 Just copy and paste this:
 
-`sudo apt-get install apache2 php7.1 libapache2-mod-php7.1 php7.1-mysql php7.1-curl php7.1-gd php7.1-intl mysql-server mysql-client ffmpeg git libimage-exiftool-perl php7.1-xml && cd /var/www/html && sudo git clone https://github.com/WWBN/AVideo-Encoder.git && sudo apt-get install python && sudo curl -L https://yt-dl.org/downloads/latest/youtube-dl -o /usr/local/bin/youtube-dl && sudo chmod a+rx /usr/local/bin/youtube-dl`
+`sudo apt-get install apache2 php7.2 libapache2-mod-php7.2 php7.2-mysql php7.2-curl php7.2-gd php7.2-intl mysql-server mysql-client ffmpeg git libimage-exiftool-perl php7.2-xml && cd /var/www/html && sudo git clone https://github.com/WWBN/AVideo-Encoder.git && sudo apt-get install python && sudo curl -L https://yt-dl.org/downloads/latest/youtube-dl -o /usr/local/bin/youtube-dl && sudo chmod a+rx /usr/local/bin/youtube-dl`
 
 or folowing the instructions
 
 
-**LAMP** is short for **L**inux, **A**pache, **M**ySQL, **P**HP. This tutorial shows how you can install an Apache web server on an Ubuntu 18.x server with PHP 7.1 (mod_php) and MySQL. A LAMP setup is a perfect basis for your AVideo Platform.
+**LAMP** is short for **L**inux, **A**pache, **M**ySQL, **P**HP. This tutorial shows how you can install an Apache web server on an Ubuntu 18.x server with PHP 7.2 (mod_php) and MySQL. A LAMP setup is a perfect basis for your AVideo Platform.
 
 **FFmpeg** is a free software project that produces libraries and programs for handling multimedia data. FFmpeg includes libavcodec, an audio/video codec library used by several other projects, libavformat (Lavf), an audio/video container mux and demux library, and the ffmpeg command line program for transcoding multimedia files.
 
@@ -13,7 +13,7 @@ or folowing the instructions
 
 To install LAMP, FFMPEG and Git just open a terminal and type the following line:
 
-`sudo apt-get install apache2 php7.1 libapache2-mod-php7.1 php7.1-mysql php7.1-curl php7.1-gd php7.1-intl mysql-server mysql-client ffmpeg git libimage-exiftool-perl`
+`sudo apt-get install apache2 php7.2 libapache2-mod-php7.2 php7.2-mysql php7.2-curl php7.2-gd php7.2-intl mysql-server mysql-client ffmpeg git libimage-exiftool-perl`
 
 after all installations are complete type this command line:
 
