@@ -1,6 +1,6 @@
 Just copy and paste this:
 
-`sudo apt-get install apache2 php7.2 libapache2-mod-php7.2 php7.2-mysql php7.2-curl php7.2-gd php7.2-intl mysql-server mysql-client ffmpeg git libimage-exiftool-perl php7.2-xml && cd /var/www/html && sudo git clone https://github.com/WWBN/AVideo-Encoder.git && sudo apt-get install python && sudo curl -L https://yt-dl.org/downloads/latest/youtube-dl -o /usr/local/bin/youtube-dl && sudo chmod a+rx /usr/local/bin/youtube-dl`
+`sudo apt-get install apache2 php7.2 libapache2-mod-php7.2 php7.2-mysql php7.2-curl php7.2-gd php7.2-intl mysql-server mysql-client ffmpeg git libimage-exiftool-perl php7.2-xml php-zip php-simplexml && cd /var/www/html && sudo git clone https://github.com/WWBN/AVideo-Encoder.git && sudo apt-get install python && sudo curl -L https://yt-dl.org/downloads/latest/youtube-dl -o /usr/local/bin/youtube-dl && sudo chmod a+rx /usr/local/bin/youtube-dl`
 
 or folowing the instructions
 
@@ -13,7 +13,7 @@ or folowing the instructions
 
 To install LAMP, FFMPEG and Git just open a terminal and type the following line:
 
-`sudo apt-get install apache2 php7.2 libapache2-mod-php7.2 php7.2-mysql php7.2-curl php7.2-gd php7.2-intl mysql-server mysql-client ffmpeg git libimage-exiftool-perl`
+`sudo apt-get install apache2 php7.2 libapache2-mod-php7.2 php7.2-mysql php7.2-curl php7.2-gd php7.2-intl php-zip php-simplexml mysql-server mysql-client ffmpeg git libimage-exiftool-perl`
 
 after all installations are complete type this command line:
 
