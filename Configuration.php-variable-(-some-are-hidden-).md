@@ -1,0 +1,12 @@
+_As the project grows, new variables are written but with the time are forgotten ( hidden )_
+
+_On this page, we will update and save this all known variable that any user could add to his configuration.php on_ `/videos` _in case does not have them._
+
+**NOTE :**
+
+0 = Disable , False
+
+1= Enable , True
+
+`$global['concurrent'] = {concurrent encoding process};` _// Default is 1, but you can have more encoding process at the same time increasing the value of this variable_
+
