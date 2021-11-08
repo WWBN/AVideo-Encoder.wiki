@@ -10,3 +10,8 @@ _On this page, we will update and save this all known variable that any user cou
 
 `$global['concurrent'] = {concurrent encoding process};` _// Default is 1, but you can have more encoding process at the same time increasing the value of this variable_
 
+`$global['php'] = '/usr/bin/php';` _// Location of the PHP executable
+
+`$global['ffmpeg'] = '/usr/bin/ffmpeg';` _// Location of the FFMPEG executable
+
+`$global['youtube-dl'] = '/usr/local/bin/youtube-dl';` _// Location of the youtube-dl executable
