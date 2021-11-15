@@ -8,6 +8,8 @@ _On this page, we will update and save this all known variable that any user cou
 
 1= Enable , True
 
+`$global['disableImportVideo'] = 1;` _// This will hide the import video tab_
+
 `$global['concurrent'] = {concurrent encoding process};` _// Default is 1, but you can have more encoding process at the same time increasing the value of this variable_
 
 `$global['php'] = '/usr/bin/php';` _// Location of the PHP executable_
