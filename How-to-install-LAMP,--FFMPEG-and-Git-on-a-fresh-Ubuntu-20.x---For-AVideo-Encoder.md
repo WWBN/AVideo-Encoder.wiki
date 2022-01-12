@@ -1,0 +1,36 @@
+Just copy and paste this:
+
+`sudo apt-get install apache2 php7.4 libapache2-mod-php7.4 php7.4-mysql php7.4-curl php7.4-gd php7.4-intl mysql-server mysql-client ffmpeg git libimage-exiftool-perl php7.4-xml php-zip php-simplexml && cd /var/www/html && sudo git clone https://github.com/WWBN/AVideo-Encoder.git`
+
+or following the instructions
+
+
+**LAMP** is short for **L**inux, **A**pache, **M**ySQL, **P**HP. This tutorial shows how you can install an Apache web server on an Ubuntu 18.x server with PHP 7.2 (mod_php) and MySQL. A LAMP setup is a perfect basis for your AVideo Platform.
+
+**FFmpeg** is a free software project that produces libraries and programs for handling multimedia data. FFmpeg includes libavcodec, an audio/video codec library used by several other projects, libavformat (Lavf), an audio/video container mux and demux library, and the FFmpeg command-line program for transcoding multimedia files.
+
+**Git** is a version control system (VCS) for tracking changes in computer files and coordinating work on those files among multiple people.
+
+To install LAMP, FFMPEG and Git just open a terminal and type the following line:
+
+`sudo apt-get install apache2 php7.2 libapache2-mod-php7.2 php7.2-mysql php7.2-curl php7.2-gd php7.2-intl php-zip php-simplexml mysql-server mysql-client ffmpeg git libimage-exiftool-perl`
+
+after all installations are complete type this command line:
+
+`cd /var/www/html && sudo git clone https://github.com/WWBN/AVideo-Encoder.git`
+
+Here you are ready to install AVideo upload and play videos, but if you want to be able to **download videos from other sites like Youtube, Vimeo, AVideo sites, and more, directly to your site**. You will need to install [youtube-dl](https://github.com/rg3/youtube-dl)
+
+youtube-dl depends on Python, so first, you will need [Python](https://www.python.org/)
+
+`sudo apt install python3-pip -y`
+
+Now to install youtube-dl right away for all UNIX users (Linux, OS X, etc.), type:
+
+`sudo pip3 install youtube-dl && sudo pip3 install --upgrade youtube-dl`
+
+We have a video that can explain more details with this step by step. 
+[Video Tutorial](http://tutorials.avideo.com/video/how-to-install-avideo-in-a-fresh-ubuntu-server)
+
+We hope you have fun!
+If you need help, have any questions or Issue please open an Issue on [https://github.com/WWBN/AVideo/issues](https://github.com/WWBN/AVideo/issues)
