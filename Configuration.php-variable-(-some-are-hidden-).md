@@ -19,3 +19,7 @@ _On this page, we will update and save this all known variable that any user cou
 `$global['youtube-dl'] = '/usr/local/bin/youtube-dl';` _// Location of the youtube-dl executable_
 
 > For example, for youtube-dl you can use proxychains so it will be  `$global['youtube-dl'] = 'proxychains youtube-dl';`
+
+
+`$global['byPassVideoFileHasErrors'] = 1;` _// Will not check the encoded file for errors [Issue#433](https://github.com/WWBN/AVideo-Encoder/issues/433)_
+
