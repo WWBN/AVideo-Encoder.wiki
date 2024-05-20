@@ -62,6 +62,18 @@ $global['ffmpeg'] = '/usr/bin/ffmpeg -hwaccel {your_gpu}';
 
 Replace `{your_gpu}` with the type of GPU you are using (e.g., `cuda`, `dxva2`, `vaapi`). Make sure your FFMPEG version and GPU drivers support the hardware acceleration method you want to use.
 
+### Video editor while encoding
+
+```php
+$global['videoEditorEnabledByDefault'] = 1; 
+```
+With this, your checkbox "Edit while Upload" will be checked by default.
+
+```php
+$global['videoEditorForcePlaylist'] = 1; 
+```
+With this, when you "Edit while Upload" it will force you to add a playlist to the video.
+
 ---
 
 This guide ensures that you're harnessing the full potential of AVideo by customizing it according to your preferences and infrastructure. Always remember to test changes in a staging environment before applying them to production.
