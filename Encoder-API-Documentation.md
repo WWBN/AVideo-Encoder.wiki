@@ -1,10 +1,8 @@
-# Encoder API Documentation
-
 This documentation covers the usage of the Encoder API endpoints. All endpoints require the following common parameters for authentication and authorization:
 
 - `user`: Your username
 - `pass`: Your password
-- `siteURL`: The URL of the site where the API is hosted
+- `siteURL`: The URL of the AVideo site where the user credentials will be used for login
 
 ## Endpoints
 
@@ -16,7 +14,7 @@ This documentation covers the usage of the Encoder API endpoints. All endpoints 
 - `queue_id`: The ID of the queue entry to be deleted.
 - `user`: Your username.
 - `pass`: Your password.
-- `siteURL`: The URL of the site where the API is hosted.
+- `siteURL`: The URL of the AVideo site where the user credentials will be used for login.
 
 **Permissions**: Your credentials must give you permissions to manipulate this `queue_id`.
 
@@ -40,7 +38,7 @@ POST /delete_queue.php
 - `priority`: The new priority value (must be between 1 to 10).
 - `user`: Your username.
 - `pass`: Your password.
-- `siteURL`: The URL of the site where the API is hosted.
+- `siteURL`: The URL of the AVideo site where the user credentials will be used for login.
 
 **Permissions**: You must be the encoder admin to change the priority. Note that the encoder admin is different from the site admin. Public encoders cannot change the priority.
 
@@ -63,7 +61,7 @@ POST /edit_queue.php
 **Required Variables**:
 - `user`: Your username.
 - `pass`: Your password.
-- `siteURL`: The URL of the site where the API is hosted.
+- `siteURL`: The URL of the AVideo site where the user credentials will be used for login.
 
 **Optional Variables**:
 - `videos_id`: The ID of the video to filter the status.
@@ -87,7 +85,7 @@ GET /get_queue_status.php
 - `queue_id`: The ID of the queue entry to be restarted.
 - `user`: Your username.
 - `pass`: Your password.
-- `siteURL`: The URL of the site where the API is hosted.
+- `siteURL`: The URL of the AVideo site where the user credentials will be used for login.
 
 **Permissions**: Your user must have permissions to edit this queue.
 
@@ -110,7 +108,7 @@ POST /restart_queue.php
 - `videoURL`: The URL of the video to be downloaded and encoded.
 - `user`: Your username.
 - `pass`: Your password.
-- `siteURL`: The URL of the site where the API is hosted.
+- `siteURL`: The URL of the AVideo site where the user credentials will be used for login.
 
 **Optional Variables**:
 - `videoTitle`: The title of the video.
