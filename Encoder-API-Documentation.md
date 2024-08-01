@@ -6,6 +6,8 @@ This documentation covers the usage of the Encoder API endpoints. All endpoints 
 
 ## Endpoints
 
+**Note**: The endpoint API will always be in the format `https://yourdomain.com/API/[endpoint].php`, where `https://yourdomain.com/` is the encoder URL.
+
 ### 1. delete_queue.php
 
 **Description**: Deletes a specific queue entry.
@@ -20,7 +22,7 @@ This documentation covers the usage of the Encoder API endpoints. All endpoints 
 
 **Example**:
 ```php
-POST /delete_queue.php
+POST https://yourdomain.com/API/delete_queue.php
 {
     "user": "your_username",
     "pass": "your_password",
@@ -44,7 +46,7 @@ POST /delete_queue.php
 
 **Example**:
 ```php
-POST /edit_queue.php
+POST https://yourdomain.com/API/edit_queue.php
 {
     "user": "your_username",
     "pass": "your_password",
@@ -68,7 +70,7 @@ POST /edit_queue.php
 
 **Example**:
 ```php
-GET /get_queue_status.php
+GET https://yourdomain.com/API/get_queue_status.php
 {
     "user": "your_username",
     "pass": "your_password",
@@ -91,7 +93,7 @@ GET /get_queue_status.php
 
 **Example**:
 ```php
-POST /restart_queue.php
+POST https://yourdomain.com/API/restart_queue.php
 {
     "user": "your_username",
     "pass": "your_password",
@@ -115,7 +117,7 @@ POST /restart_queue.php
 
 **Example**:
 ```php
-POST /submit_video.php
+POST https://yourdomain.com/API/submit_video.php
 {
     "user": "your_username",
     "pass": "your_password",
