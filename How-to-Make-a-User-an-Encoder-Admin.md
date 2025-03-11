@@ -22,6 +22,8 @@ If you are an **Encoder Admin**, you will see three additional tabs in the AVide
    - Set priority levels for uploads (lower priority means the video will be encoded first).
    - Promote regular users to **Encoder Admins**, if you are an admin.
 
+![image](https://github.com/user-attachments/assets/585be56c-3b46-4b45-b06d-d2d457453010)
+
 ## How to Become an Encoder Admin
 
 By default, the AVideo user that you use to install the encoder will be set as the **Encoder Admin**. However, if you **rename this user**, they will lose Encoder Admin access. In this case, you will need either another admin to grant access again or use the command line method below.
